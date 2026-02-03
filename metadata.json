@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ChemMentor NEB",
+  "description": "An AI-powered Chemistry tutor specialized for the Nepal Board (NEB) Class 11 & 12 curriculum, capable of solving numericals and analyzing problem photos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
